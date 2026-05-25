@@ -4,7 +4,7 @@ from pathlib import Path
 
 from mlx_audio.tts.utils import load_model
 
-MODEL_PATH = "/Users/mac/.cache/huggingface/hub/Qwen3-TTS-VoiceDesign-8bit"
+MODEL_PATH = "/Users/mac/.cache/huggingface/hub/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit"
 # DEFAULT_INSTRUCT = "体现撒娇稚嫩的萝莉女声，音调偏高且起伏明显，营造出黏人、做作又刻意卖萌的听觉效果"
 DEFAULT_INSTRUCT = "成熟、吐字清晰的女声，语气专业且具有权威感。语速适中、从容且清晰，非常适合教育类内容、技术教程和教学视频。声音听起来自信、经验极其丰富，同时温暖且具有吸引力，能够在进行详细的结构讲解时保持听众的注意力。发音清晰，并在潜台词中带有一种充满活力和启发性的感觉"
 

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from mlx_audio.tts.utils import load_model
 
-MODEL_PATH = "/Users/mac/.cache/huggingface/hub/Qwen3-TTS-CustomVoice-8bit"
+MODEL_PATH = "/Users/mac/.cache/huggingface/hub/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit "
 DEFAULT_OUTPUT_PATH = "./outputs/voice/"
 DEFAULT_VOICE = "Serena"
 DEFAULT_SPEED = 1.0
