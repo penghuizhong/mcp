@@ -12,3 +12,4 @@ output/
 *.srt
 *.vtt
 *.md
+!README.md
