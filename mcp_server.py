@@ -2,6 +2,7 @@
 MCP 服务 — opencode 通过 MCP 协议调用工具
 """
 
+import sys
 from model_manager import load_tts, load_asr, load_aligner
 from mcp.server.fastmcp import FastMCP
 
