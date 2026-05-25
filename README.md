@@ -17,12 +17,6 @@
 | `asr.py` | Qwen3-ASR-0.6B-8bit | 语音转文字 |
 | `subtitle.py` | Qwen3-ForcedAligner-0.6B-8bit | 语音 + 文本 → 对齐字幕（SRT/VTT） |
 
-## 聊天
-
-| 文件 | 模型 | 功能 |
-|------|------|------|
-| `mlx-lm/chat.py` | Qwen3.5-4B-OptiQ-4bit | 本地聊天 + 流式语音朗读 |
-
 ## 使用方法
 
 所有工具均支持两种模式：
@@ -37,8 +31,23 @@ python clone.py --text "你好" --ref-audio ref.wav --ref-text "参考文本"
 python voicedesign.py
 ```
 
+## 聊天
+
+| 文件 | 模型 | 功能 |
+|------|------|------|
+| `mlx-lm/chat.py` | Qwen3.5-4B-OptiQ-4bit | 本地聊天 + 流式语音朗读 |
+
+## MCP 服务
+
+| 目录 | 功能 |
+|------|------|
+| `fun-asr/` | 语音识别 MCP 服务（server），提供 ASR 工具调用 |
+| `qwen3-asr/` | Qwen3-ASR MCP 服务（server），ASR 工具封装 |
+| `local_fast_grep/` | 本地代码搜索 MCP 服务（server），基于 ripgrep |
+
 ## 依赖
 
 - `mlx-audio` / `mlx-lm`（MLX 音频/语言模型）
 - `sounddevice`（本地播放）
 - `librosa`（音频重采样）
+- `mcp`（MCP 协议服务端）
